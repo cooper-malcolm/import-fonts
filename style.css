@@ -1,0 +1,36 @@
+/* Custom font: must be at the top of the file */
+@font-face {
+  font-family: "ZeyadaCustom";
+  src: url("fonts/Zeyada-Regular.ttf");
+}
+
+/* Google Fonts */
+#playwrite {
+  font-family: "Playwrite AU SA Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#black-ops-one {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#zeyada {
+  font-family: "Zeyada", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#dancing-script {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Custom font */
+#custom-font {
+  font-family: "ZeyadaCustom", sans-serif;
+}
